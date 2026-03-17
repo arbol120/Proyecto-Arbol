@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Árbol en Canvas</title>
+</head>
+<body>
+  <canvas id="lienzo" width="400" height="400"></canvas>
+
+  <script>
+    const canvas = document.getElementById("lienzo");
+    const ctx = canvas.getContext("2d");
+
+    // Tronco
+    ctx.fillStyle = "#8B4513"; // café
+    ctx.fillRect(180, 200, 40, 120);
+
+    // Copa del árbol (círculos)
+    ctx.fillStyle = "green";
+
+    ctx.beginPath();
+    ctx.arc(200, 180, 50, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(160, 200, 40, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(240, 200, 40, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(200, 140, 40, 0, Math.PI * 2);
+    ctx.fill();
+  </script>
+</body>
+</html>
